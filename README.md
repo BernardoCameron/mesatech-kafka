@@ -73,3 +73,11 @@ Se publican con el script (el invalido primero, despues el valido):
 | solicitud-creada | prioridad vacia |
 | solicitud-estado | estadoNuevo con un valor que no existe (TERMINADA) |
 | prioridad-cambiada | nombreNuevo con solo espacios |
+
+## Despliegue en EC2
+
+Con `KAFKA_EXTERNAL_HOST` = IP privada de la EC2 y `KAFKA_UI_CLAVE` en el `.env`:
+
+```
+docker compose -f compose.yaml -f compose.auth.yaml up -d
+```
